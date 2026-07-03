@@ -24,28 +24,13 @@ Traditional AI assistants often rely on cloud-hosted models, presenting several 
 
 ## 📸 Screenshots
 
-*Below are placeholders for the visual interface of 2nd Teacher. Add your own screenshots to `docs/screenshots/` to display them here.*
+### Welcome & Main Chat Interface
+![Main Chat Interface](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/main_chat.png)
 
-| **Main Chat Interface** | **PDF Library & Chat (RAG)** |
+### AI Model Manager & Recommendations
+| **AI Model Manager** | **Recommended AI Models** |
 |:---:|:---:|
-| ![Main Chat Interface](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/main_chat.png) | ![PDF Chat](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/pdf_chat.png) |
-
-| **Image Analysis (Vision)** | **Source Attribution Details** |
-|:---:|:---:|
-| ![Image Analysis](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/image_analysis.png) | ![Source Attribution](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/source_attribution.png) |
-
-| **Performance Metrics** | **Mobile Responsive View** |
-|:---:|:---:|
-| ![Performance Metrics](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/performance_metrics.png) | ![Mobile View](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/mobile_view.png) |
-
----
-
-## 📺 Demo & Gallery
-
-Since **2nd Teacher** is designed to run entirely locally, there is no public web-hosted demonstration.
-
-- [Watch the Demo Video](https://github.com/AMIYA147/local-chatbot-/raw/main/docs/demo.mp4) *(Placeholder)*
-- [View Walkthrough GIF](https://github.com/AMIYA147/local-chatbot-/raw/main/docs/demo.gif) *(Placeholder)*
+| ![AI Model Manager](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/model_manager.png) | ![Recommended AI Models](https://raw.githubusercontent.com/AMIYA147/local-chatbot-/main/docs/screenshots/recommended_models.png) |
 
 ---
 
